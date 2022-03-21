@@ -12,6 +12,8 @@ O primeiro passo é instalar o editor de código que usaremos para programar o a
 
 Um rápido tutorial para baixar e instalar a ferramenta: https://www.youtube.com/watch?v=_R6YslWRUFk
 
+Link para download: https://code.visualstudio.com/download
+
 2-Instalar o Ruby e o Ruby on Rails:
 
 Agora com nossa IDE instalada temos que escolher e instalar os requisitos da linguagem escolhida para programar:
@@ -19,3 +21,6 @@ Agora com nossa IDE instalada temos que escolher e instalar os requisitos da lin
 Um link para isso seria: https://onebitcode.com/guia-de-instalacao-do-ruby-on-rails/
 
 Onde se cobre a instalação para todos os sistemas operacionais.
+
+3- Como iniciar um projeto:
+
