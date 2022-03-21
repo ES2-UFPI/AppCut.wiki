@@ -20,7 +20,9 @@ Certificando-se de ter instalado corretamente em sua máquina o VSCode e o ruby,
 ## 1 - Criar  projeto
 crie um novo projeto com ruby on rails digitando o seguinte comando:
 
+<div align=center>
 ![image](https://user-images.githubusercontent.com/43191511/159304471-4bb4b696-33c3-46b1-80d2-555874d42385.png)
+</div>
 
 As dependências serão instaladas:
 
@@ -46,6 +48,9 @@ A seguinte tela será exibida:
 
 ***
 # 3 - Banco de Dados
+ ## Videos
+[Get starting Ruby on Rails](https://www.youtube.com/watch?v=9hhs-70OOwg)
+
 
 
 
