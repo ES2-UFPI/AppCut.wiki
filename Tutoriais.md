@@ -36,8 +36,6 @@ Com tudo pronto digite os comandos a seguir:
 visite:
 
  ```
-Visite:
-
  http://localhost:3000
 ```
 
