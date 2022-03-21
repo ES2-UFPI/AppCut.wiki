@@ -55,6 +55,8 @@ A seguinte tela será exibida:
 
 [Instalação do Ruby - Alison Luiz](https://drive.google.com/file/d/11v_SNcuzy5MCMw_opLWYZujvxU7UdAWO/view?usp=sharing)
 
+[Arquitetura MVC - Iarhel Andrade](https://youtu.be/4J3LZUz3itU)
+
 
 
 
