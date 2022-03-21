@@ -53,7 +53,7 @@ A seguinte tela será exibida:
 
 [Persistência de dados - Daniel Evani](https://drive.google.com/file/d/1SLFbfTmfTI25Mk_l27klz_e3WvM1g7cY/view)
 
-
+[Instalação do Ruby - Alison Luiz](https://drive.google.com/file/d/11v_SNcuzy5MCMw_opLWYZujvxU7UdAWO/view?usp=sharing)
 
 
 
