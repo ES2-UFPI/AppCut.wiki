@@ -49,7 +49,7 @@ A seguinte tela será exibida:
 ## 3 - Banco de Dados
 
  ## 4 - Videos
-[Get starting Ruby on Rails](https://www.youtube.com/watch?v=9hhs-70OOwg)
+[Get starting Ruby on Rails - Lucas Matheus](https://www.youtube.com/watch?v=9hhs-70OOwg)
 
 
 
