@@ -26,7 +26,7 @@ As dependências serão instaladas:
 
 ![image](https://user-images.githubusercontent.com/43191511/159304897-ada2e9ce-cbb2-415e-bfae-e298f3d2df0d.png)
 
-## 2 - executar
+## 2 - Executar
 Vale ressaltar que o Framework Ruby on Rails utiliza o Modelo MVC (model,view,controller).
 
 Com tudo pronto digite os comandos a seguir:
@@ -43,6 +43,9 @@ A seguinte tela será exibida:
 
 ![image](https://user-images.githubusercontent.com/43191511/159310535-a1c1e985-e0b2-4fc0-9acb-e7b4746ea0cd.png)
 
+
+***
+# 3 - Banco de Dados
 
 
 
