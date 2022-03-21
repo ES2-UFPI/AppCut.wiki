@@ -51,6 +51,7 @@ A seguinte tela será exibida:
  ## 4 - Videos
 [Get starting Ruby on Rails - Lucas Matheus](https://www.youtube.com/watch?v=9hhs-70OOwg)
 
+[Persistência de dados - Daniel Evani](https://drive.google.com/file/d/1SLFbfTmfTI25Mk_l27klz_e3WvM1g7cY/view)
 
 
 
