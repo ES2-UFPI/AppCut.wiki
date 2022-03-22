@@ -46,9 +46,8 @@ A seguinte tela será exibida:
 
 
 ***
-## 3 - Banco de Dados
 
- ## 4 - Videos
+ ## 3 - Videos
 [Instalação do Ruby - Alison Luiz](https://drive.google.com/file/d/11v_SNcuzy5MCMw_opLWYZujvxU7UdAWO/view?usp=sharing)
 
 [Get starting Ruby on Rails - Lucas Matheus](https://www.youtube.com/watch?v=9hhs-70OOwg)
