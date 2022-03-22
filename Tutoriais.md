@@ -49,13 +49,16 @@ A seguinte tela será exibida:
 ## 3 - Banco de Dados
 
  ## 4 - Videos
+[Instalação do Ruby - Alison Luiz](https://drive.google.com/file/d/11v_SNcuzy5MCMw_opLWYZujvxU7UdAWO/view?usp=sharing)
+
 [Get starting Ruby on Rails - Lucas Matheus](https://www.youtube.com/watch?v=9hhs-70OOwg)
+
+[Arquitetura MVC - Iarhel Andrade](https://youtu.be/4J3LZUz3itU)
+
+
 
 [Persistência de dados - Daniel Evani](https://drive.google.com/file/d/1SLFbfTmfTI25Mk_l27klz_e3WvM1g7cY/view)
 
-[Instalação do Ruby - Alison Luiz](https://drive.google.com/file/d/11v_SNcuzy5MCMw_opLWYZujvxU7UdAWO/view?usp=sharing)
-
-[Arquitetura MVC - Iarhel Andrade](https://youtu.be/4J3LZUz3itU)
 
 
 
