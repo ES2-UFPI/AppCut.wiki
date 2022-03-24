@@ -73,25 +73,30 @@
 <tr>
 <td>#PB3</td>
 <td>Visualizar perfil de barbearias</td>
+<td>4</td>
 </tr>
 <tr>
-<td>Data de término</td>
-<td>05/04/2022</td>
+<td>#PB8</td>
+<td>Listar candidatos agendados</td>
+<td>10</td>
 </tr>
 <tr>
-<td>Total de pontos</td>
-<td>...</td>
+<td>#PB9</td>
+<td>Cadastrar horários de atendimento</td>
+<td>11</td>
 </tr>
 <tr>
-<td>Duração</td>
-<td>14 dias</td>
-</tr>
-<tr>
-<td>Líder</td>
-<td>...</td>
+<td>#PB10</td>
+<td>Sistemas de pagamentos</td>
+<td>14</td>
 </tr>
 </tbody>
 </table>
+
+## Avaliação de Sprint
+
+Lider: Lucas Matheus()
+
 
 
 ### Papéis
