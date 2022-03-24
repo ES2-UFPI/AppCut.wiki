@@ -67,6 +67,8 @@
 <th>Numero</th>
 <th>Estória</th>
 <th>Pontos</th>
+<th>Responsável</th>
+<th>Finalizada</th>
 </tr>
 </thead>
 <tbody>
@@ -74,21 +76,29 @@
 <td>#PB3</td>
 <td>Visualizar perfil de barbearias</td>
 <td>4</td>
+<td>Lucas matheus</td>
+<td>não</td>
 </tr>
 <tr>
 <td>#PB8</td>
 <td>Listar candidatos agendados</td>
 <td>10</td>
+<td>Daniel Evani</td>
+<td>não</td>
 </tr>
 <tr>
 <td>#PB9</td>
 <td>Cadastrar horários de atendimento</td>
 <td>11</td>
+<td>Iarhel</td>
+<td>não</td>
 </tr>
 <tr>
 <td>#PB10</td>
 <td>Sistemas de pagamentos</td>
 <td>14</td>
+<td>Alisson</td>
+<td>não</td>
 </tr>
 </tbody>
 </table>
