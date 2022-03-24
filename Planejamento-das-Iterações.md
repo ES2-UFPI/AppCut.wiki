@@ -64,8 +64,8 @@
 <table role="table">
 <thead>
 <tr>
-<th>Numero</th>
-<th>Estória</th>
+<th>Backlog item</th>
+<th>Atividade</th>
 <th>Pontos</th>
 <th>Responsável</th>
 <th>Finalizada</th>
