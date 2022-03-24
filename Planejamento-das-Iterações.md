@@ -45,7 +45,7 @@
 </tr>
 <tr>
 <td>Total de pontos</td>
-<td>38</td>
+<td>76</td>
 </tr>
 <tr>
 <td>Duração</td>
@@ -74,29 +74,58 @@
 </thead>
 <tbody>
 <tr>
-<td>#PB3</td>
-<td>Visualizar perfil de barbearias</td>
+<td>#PB3 - Visualizar perfil de barbearias</td>
+<td>Visualizar perfil de barbearias(Backend)</td>
 <td>4</td>
 <td>Lucas matheus</td>
 <td>não</td>
 </tr>
 <tr>
-<td>#PB8</td>
-<td>Listar candidatos agendados</td>
+<td>#PB3 - Visualizar perfil de barbearias</td>
+<td>Visualizar perfil de barbearias(Frontend)</td>
+<td>4</td>
+<td>Lucas matheus</td>
+<td>não</td>
+</tr>
+<tr>
+<td>#PB8 - Listar candidatos agendados</td>
+<td>Listar candidatos agendados(Backend)</td>
 <td>10</td>
 <td>Daniel Evani</td>
 <td>não</td>
 </tr>
 <tr>
-<td>#PB9</td>
-<td>Cadastrar horários de atendimento</td>
+<tr>
+<td>#PB8 - Listar candidatos agendados</td>
+<td>Listar candidatos agendados(Frontend)</td>
+<td>10</td>
+<td>Daniel Evani</td>
+<td>não</td>
+</tr>
+<tr>
+<td>#PB9 - Cadastrar horários de atendimento</td>
+<td>Cadastrar horários de atendimento(Backend)</td>
 <td>11</td>
 <td>Iarhel</td>
 <td>não</td>
 </tr>
 <tr>
-<td>#PB10</td>
-<td>Sistemas de pagamentos</td>
+<td>#PB9 - Cadastrar horários de atendimento</td>
+<td>Cadastrar horários de atendimento(Frontend)</td>
+<td>11</td>
+<td>Iarhel</td>
+<td>não</td>
+</tr>
+<tr>
+<td>#PB10 - Sistemas de pagamentos</td>
+<td>Sistemas de pagamentos(Backend)</td>
+<td>14</td>
+<td>Alisson</td>
+<td>não</td>
+</tr>
+<tr>
+<td>#PB10 - Sistemas de pagamentos</td>
+<td>Sistemas de pagamentos(Frontend)</td>
 <td>14</td>
 <td>Alisson</td>
 <td>não</td>
