@@ -22,13 +22,10 @@
 
 </table>
 
-### 1ª Iteração
-
-***
+## 1ª Iteração
 
 ### Informações do Sprint
 
-***
 
 <table role="table">
 <thead>
@@ -60,6 +57,42 @@
 </tr>
 </tbody>
 </table>
+
+## Estórias do Sprint
+
+
+<table role="table">
+<thead>
+<tr>
+<th>Numero</th>
+<th>Estória</th>
+<th>Pontos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>#PB3</td>
+<td>Visualizar perfil de barbearias</td>
+</tr>
+<tr>
+<td>Data de término</td>
+<td>05/04/2022</td>
+</tr>
+<tr>
+<td>Total de pontos</td>
+<td>...</td>
+</tr>
+<tr>
+<td>Duração</td>
+<td>14 dias</td>
+</tr>
+<tr>
+<td>Líder</td>
+<td>...</td>
+</tr>
+</tbody>
+</table>
+
 
 ### Papéis
 
