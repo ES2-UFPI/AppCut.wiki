@@ -45,7 +45,7 @@
 </tr>
 <tr>
 <td>Total de pontos</td>
-<td>...</td>
+<td>38</td>
 </tr>
 <tr>
 <td>Duração</td>
@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td>Líder</td>
-<td>...</td>
+<td>Lucas Matheus</td>
 </tr>
 </tbody>
 </table>
@@ -69,6 +69,7 @@
 <th>Pontos</th>
 <th>Responsável</th>
 <th>Finalizada</th>
+<th>Issue</th>
 </tr>
 </thead>
 <tbody>
