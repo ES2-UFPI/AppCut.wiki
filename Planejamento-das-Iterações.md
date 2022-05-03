@@ -66,16 +66,18 @@
 <tr>
 <th>Backlog item</th>
 <th>Atividade</th>
+<th>Issue</th>
 <th>Pontos</th>
 <th>Responsável</th>
 <th>Finalizada</th>
-<th>Issue</th>
+
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>#PB3 - Visualizar perfil de barbearias</td>
 <td>Visualizar perfil de barbearias(Backend)</td>
+<td>4</td>
 <td>4</td>
 <td>Lucas matheus</td>
 <td>não</td>
