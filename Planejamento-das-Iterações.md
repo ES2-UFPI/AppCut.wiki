@@ -86,12 +86,14 @@
 <td>#PB3 - Visualizar perfil de barbearias</td>
 <td>Visualizar perfil de barbearias(Frontend)</td>
 <td>4</td>
+<td>4</td>
 <td>Lucas matheus</td>
 <td>não</td>
 </tr>
 <tr>
 <td>#PB8 - Listar candidatos agendados</td>
 <td>Listar candidatos agendados(Backend)</td>
+<td>10</td>
 <td>10</td>
 <td>Daniel Evani</td>
 <td>não</td>
@@ -101,12 +103,14 @@
 <td>#PB8 - Listar candidatos agendados</td>
 <td>Listar candidatos agendados(Frontend)</td>
 <td>10</td>
+<td>10</td>
 <td>Daniel Evani</td>
 <td>não</td>
 </tr>
 <tr>
 <td>#PB9 - Cadastrar horários de atendimento</td>
 <td>Cadastrar horários de atendimento(Backend)</td>
+<td>11</td>
 <td>11</td>
 <td>Iarhel</td>
 <td>não</td>
@@ -115,12 +119,14 @@
 <td>#PB9 - Cadastrar horários de atendimento</td>
 <td>Cadastrar horários de atendimento(Frontend)</td>
 <td>11</td>
+<td>11</td>
 <td>Iarhel</td>
 <td>não</td>
 </tr>
 <tr>
 <td>#PB10 - Sistemas de pagamentos</td>
 <td>Sistemas de pagamentos(Backend)</td>
+<td>14</td>
 <td>14</td>
 <td>Alisson</td>
 <td>não</td>
@@ -129,21 +135,53 @@
 <td>#PB10 - Sistemas de pagamentos</td>
 <td>Sistemas de pagamentos(Frontend)</td>
 <td>14</td>
+<td>14</td>
 <td>Alisson</td>
 <td>não</td>
 </tr>
 </tbody>
 </table>
 
-## Avaliação de Sprint
+## Avaliação do Desempenho
+<table role="table">
+<thead>
+<tr>
+<th>Membro</th>
+<th>Desempenho</th>
+<th>Avaliação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/lucasmatheus001">Lucas Matheus</a></td>
+<td>1</td>
+<td>Participou do desenvolvimento de atividades</td>
+</tr>
+<tr>
+</tr>
+<tr>
+<td><a href="https://github.com/iarhel">Iarhel Andrade</a></td>
+<td>1</td>
+<td>Participou do desenvolvimento de atividades</td>
+</tr>
+<tr>
+<td><a href="https://github.com/louzeiroalison">Alison Luiz</a></td>
+<td>0</td>
+<td>Desistente</td>
+</tr>
+<tr>
+<td><a href="https://github.com/darkwhatchd">Daniel Evani</a></td>
+<td>1</td>
+<td>Participou do desenvolvimento de atividades</td>
+</tr>
+</tbody>
+</table>
 
 Lider: Lucas Matheus()
 
 
 
-### Papéis
-
-***
+## Papéis
 
 <table role="table">
 <thead>
@@ -174,7 +212,32 @@ Lider: Lucas Matheus()
 </tbody>
 </table>
 
-### História Planejada Do Sprint
+## Sprint Review
+
+### planejado
+
+* Criação do ambiente de desenvolvimento;
+* Ver prioridades a serem executadas;
+* modelar o Banco de Dados.
+
+### Implementado
+
+* Divisão das issues atividades entre os membros;
+* agrupar prioridades para serem executadas;
+* cadastro de cliente do tipo : Barbearia e Cliente.
+
+## Sprint Retrospective
+
+### problemas
+
+* Faltou uma organização melhor para execução da sprint;
+* Pouco conhecimento em certas metodologias e tecnologias;
+* Atividades acabaram tendo um tempo maior e complexidade maior que o esperado.
+
+### Ações
+
+* Reavaliar com time os cards a serem feitos na próxima sprint;
+* observar melhor a complexidade e tempo de execução de atividades.
 
 ***
 
