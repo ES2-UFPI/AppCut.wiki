@@ -294,7 +294,7 @@ Lider: Lucas Matheus()
 <tr>
 <td>#PB3 - Visualizar perfil de barbearias</td>
 <td>Visualizar perfil de barbearias(Backend)</td>
-<td>4</td>
+<td>#1</td>
 <td>4</td>
 <td>Lucas matheus</td>
 <td>não</td>
@@ -302,7 +302,7 @@ Lider: Lucas Matheus()
 <tr>
 <td>#PB3 - Visualizar perfil de barbearias</td>
 <td>Visualizar perfil de barbearias(Frontend)</td>
-<td>4</td>
+<td>#2</td>
 <td>4</td>
 <td>Lucas matheus</td>
 <td>não</td>
@@ -310,7 +310,7 @@ Lider: Lucas Matheus()
 <tr>
 <td>#PB8 - Listar candidatos agendados</td>
 <td>Listar candidatos agendados(Backend)</td>
-<td>10</td>
+<td>#3</td>
 <td>10</td>
 <td>Daniel Evani</td>
 <td>não</td>
@@ -319,7 +319,7 @@ Lider: Lucas Matheus()
 <tr>
 <td>#PB8 - Listar candidatos agendados</td>
 <td>Listar candidatos agendados(Frontend)</td>
-<td>10</td>
+<td>#4</td>
 <td>10</td>
 <td>Daniel Evani</td>
 <td>não</td>
@@ -327,7 +327,7 @@ Lider: Lucas Matheus()
 <tr>
 <td>#PB9 - Cadastrar horários de atendimento</td>
 <td>Cadastrar horários de atendimento(Backend)</td>
-<td>11</td>
+<td>#5</td>
 <td>11</td>
 <td>Iarhel</td>
 <td>não</td>
@@ -335,7 +335,7 @@ Lider: Lucas Matheus()
 <tr>
 <td>#PB9 - Cadastrar horários de atendimento</td>
 <td>Cadastrar horários de atendimento(Frontend)</td>
-<td>11</td>
+<td>#6</td>
 <td>11</td>
 <td>Iarhel</td>
 <td>não</td>
@@ -343,7 +343,7 @@ Lider: Lucas Matheus()
 <tr>
 <td>#PB10 - Sistemas de pagamentos</td>
 <td>Sistemas de pagamentos(Backend)</td>
-<td>14</td>
+<td>#7</td>
 <td>14</td>
 <td>Alisson</td>
 <td>não</td>
@@ -351,10 +351,45 @@ Lider: Lucas Matheus()
 <tr>
 <td>#PB10 - Sistemas de pagamentos</td>
 <td>Sistemas de pagamentos(Frontend)</td>
-<td>14</td>
+<td>#8</td>
 <td>14</td>
 <td>Alisson</td>
 <td>não</td>
+</tr>
+</tbody>
+</table>
+
+## Avaliação do Desempenho
+<table role="table">
+<thead>
+<tr>
+<th>Membro</th>
+<th>Desempenho</th>
+<th>Avaliação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/lucasmatheus001">Lucas Matheus</a></td>
+<td>1</td>
+<td>Participou do desenvolvimento de atividades</td>
+</tr>
+<tr>
+</tr>
+<tr>
+<td><a href="https://github.com/iarhel">Iarhel Andrade</a></td>
+<td>1</td>
+<td>Participou do desenvolvimento de atividades</td>
+</tr>
+<tr>
+<td><a href="https://github.com/louzeiroalison">Alison Luiz</a></td>
+<td>0</td>
+<td>Desistente</td>
+</tr>
+<tr>
+<td><a href="https://github.com/darkwhatchd">Daniel Evani</a></td>
+<td>1</td>
+<td>Participou do desenvolvimento de atividades</td>
 </tr>
 </tbody>
 </table>
