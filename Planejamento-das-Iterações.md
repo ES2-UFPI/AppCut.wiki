@@ -193,7 +193,7 @@ Lider: Lucas Matheus()
 
 ## Sprint Review
 
-### planejado
+### Planejado
 
 * Criação do ambiente de desenvolvimento;
 * Ver prioridades a serem executadas;
@@ -407,7 +407,7 @@ Lider: Lucas Matheus()
 
 ## Sprint Review
 
-### planejado
+### Planejado
 
 * Remodular banco (BDR);
 * Observar os cards novamente e realizar uma nova divisão se baseando nas prioridades a serem executadas;
