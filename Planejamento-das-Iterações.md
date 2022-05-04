@@ -15,14 +15,14 @@
 </thead>
 <tbody>
 <tr>
-<td>22/03/2022</td>
+<td>24/03/2022</td>
 <td>0.1.1</td>
 <td>Sprint 1</td>
 <td><a href="https://github.com/lucasmatheus001">Lucas Matheus</a></td>
 </tr>
 
 <tr>
-<td>19/04/2022</td>
+<td>14/04/2022</td>
 <td>0.2.0</td>
 <td>Sprint 2</td>
 <td><a href="https://github.com/darkwhatchd">Daniel Evani</a></td>
