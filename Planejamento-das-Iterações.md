@@ -298,41 +298,33 @@ Lider: Lucas Matheus()
 <td>não</td>
 </tr>
 
-</tbody>
-</table>
+<tr>
+<td>Criar a Tabela ProfessionalProfile</td>
+<td>Criar a tabela ProfessionalProfile</td>
+<td>#12</td>
+<td>14</td>
+<td>Lucas</td>
+<td>sim</td>
+</tr>
 
-## Avaliação do Desempenho
-<table role="table">
-<thead>
 <tr>
-<th>Membro</th>
-<th>Desempenho</th>
-<th>Avaliação</th>
+<td>Resolução problema Postgresql</td>
+<td>Resolução problema Postgresql</td>
+<td>#11</td>
+<td>5</td>
+<td>Iarhel</td>
+<td>sim</td>
 </tr>
-</thead>
-<tbody>
+
 <tr>
-<td><a href="https://github.com/lucasmatheus001">Lucas Matheus</a></td>
-<td>1</td>
-<td>Participou do desenvolvimento de atividades</td>
+<td>Criar tabela HaircutSchedule</td>
+<td>Criar tabela HaircutSchedule</td>
+<td>#17</td>
+<td>10</td>
+<td>Daniel</td>
+<td>sim</td>
 </tr>
-<tr>
-</tr>
-<tr>
-<td><a href="https://github.com/iarhel">Iarhel Andrade</a></td>
-<td>1</td>
-<td>Participou do desenvolvimento de atividades</td>
-</tr>
-<tr>
-<td><a href="https://github.com/louzeiroalison">Alison Luiz</a></td>
-<td>0</td>
-<td>Desistente</td>
-</tr>
-<tr>
-<td><a href="https://github.com/darkwhatchd">Daniel Evani</a></td>
-<td>1</td>
-<td>Participou do desenvolvimento de atividades</td>
-</tr>
+
 </tbody>
 </table>
 
@@ -409,28 +401,35 @@ Lider: Lucas Matheus()
 
 ### planejado
 
-* Criação do ambiente de desenvolvimento;
-* Ver prioridades a serem executadas;
-* modelar o Banco de Dados.
+* Remodular banco (BDR);
+* Observar os cards novamente e realizar uma nova divisão se baseando nas prioridades a serem executadas;
+* Cadastro usuários;
+* Cadastro de endereços;
+* Cadastro de perfis do tipo Barbearia;
+* Cadastro de Agendamentos;
+* Visualização de barbearias;
 
 ### Implementado
 
-* Divisão das issues atividades entre os membros;
-* agrupar prioridades para serem executadas;
+* Divisão concretas das issues conforme prioridades;
+* Divisão mais eficaz do Banco de dados;
 * cadastro de cliente do tipo : Barbearia e Cliente.
+* Cadastro de endereços;
+* Cadastro de perfis do tipo Barbearia;
+* Cadastro de Agendamentos;
+* Visualização de barbearias
 
 ## Sprint Retrospective
 
 ### problemas
 
-* Faltou uma organização melhor para execução da sprint;
-* Pouco conhecimento em certas metodologias e tecnologias;
+* Alguns membros estavam com problemas no banco de dados Postgres, mas o problema foi resolvido.
 * Atividades acabaram tendo um tempo maior e complexidade maior que o esperado.
 
 ### Ações
 
-* Reavaliar com time os cards a serem feitos na próxima sprint;
-* observar melhor a complexidade e tempo de execução de atividades.
+* Reavalização realizada com o time, sobre a prioridade a ser seguida no trabalho;
+* Discussões sobre a melhor forma de implementar o BDR;
 
 ***
 
