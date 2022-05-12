@@ -440,6 +440,240 @@ Lider: Lucas Matheus()
 * Discussões sobre a melhor forma de implementar o BDR;
 
 ***
+## 3ª Iteração
+
+### Informações do Sprint
+
+
+<table role="table">
+<thead>
+<tr>
+<th>Descrição</th>
+<th>Valor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Data de início</td>
+<td>05/05/2022</td>
+</tr>
+<tr>
+<td>Data de término</td>
+<td>12/05/2022</td>
+</tr>
+<tr>
+<td>Total de pontos</td>
+<td>14</td>
+</tr>
+<tr>
+<td>Duração</td>
+<td>7 dias</td>
+</tr>
+<tr>
+<td>Líder</td>
+<td>Daniel Evani</td>
+</tr>
+</tbody>
+</table>
+
+## Estórias do Sprint
+
+<table role="table">
+<thead>
+<tr>
+<th>Backlog item</th>
+<th>Atividade</th>
+<th>Issue</th>
+<th>Pontos</th>
+<th>Responsável</th>
+<th>Finalizada</th>
+
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Visualizar perfil de barbearias</td>
+<td>Visualizar perfil de barbearias</td>
+<td>#1</td>
+<td>4</td>
+<td>Lucas matheus</td>
+<td>sim</td>
+</tr>
+<tr>
+<td>Listar candidatos agendados</td>
+<td>Listar candidatos agendados</td>
+<td>#3</td>
+<td>10</td>
+<td>Daniel Evani</td>
+<td>sim</td>
+</tr>
+<tr>
+
+<tr>
+<td>Cadastrar horários de atendimento</td>
+<td>Cadastrar horários de atendimento</td>
+<td>#5</td>
+<td>11</td>
+<td>Iarhel</td>
+<td>sim</td>
+</tr>
+
+<tr>
+<td>Sistemas de pagamentos</td>
+<td>Sistemas de pagamentos</td>
+<td>#7</td>
+<td>14</td>
+<td>Alisson</td>
+<td>não</td>
+</tr>
+
+<tr>
+<td>Criar funcionalidades de  ProfessionalProfile</td>
+<td>Criar funcionalidades de ProfessionalProfile</td>
+<td>#12</td>
+<td>14</td>
+<td>Lucas</td>
+<td>sim</td>
+</tr>
+
+<tr>
+<td>Resolução problema Postgresql</td>
+<td>Resolução problema Postgresql</td>
+<td>#11</td>
+<td>5</td>
+<td>Iarhel</td>
+<td>sim</td>
+</tr>
+
+<tr>
+<td>Criar funcionalidades de  HaircutSchedule</td>
+<td>Criar funcionalidades de  HaircutSchedule</td>
+<td>#17</td>
+<td>10</td>
+<td>Daniel</td>
+<td>sim</td>
+</tr>
+
+
+<tr>
+<td>Funcionalidade de avaliações de uma barbearia</td>
+<td>Funcionalidade de avaliações de uma barbearia</td>
+<td>#25</td>
+<td>10</td>
+<td>Lucas</td>
+<td>sim</td>
+</tr>
+
+</tbody>
+</table>
+
+## Avaliação do Desempenho
+
+<table role="table">
+<thead>
+<tr>
+<th>Membro</th>
+<th>Desempenho</th>
+<th>Avaliação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/lucasmatheus001">Lucas Matheus</a></td>
+<td>1</td>
+<td>Participou do desenvolvimento de atividades</td>
+</tr>
+<tr>
+</tr>
+<tr>
+<td><a href="https://github.com/iarhel">Iarhel Andrade</a></td>
+<td>1</td>
+<td>Participou do desenvolvimento de atividades</td>
+</tr>
+<tr>
+<td><a href="https://github.com/louzeiroalison">Alison Luiz</a></td>
+<td>0</td>
+<td>Desistente</td>
+</tr>
+<tr>
+<td><a href="https://github.com/darkwhatchd">Daniel Evani</a></td>
+<td>1</td>
+<td>Participou do desenvolvimento de atividades</td>
+</tr>
+</tbody>
+</table>
+
+Lider: Lucas Matheus()
+
+## Papéis
+
+<table role="table">
+<thead>
+<tr>
+<th>Papel</th>
+<th>Nome</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Desenvolvedor e Avaliador</td>
+<td><a href="https://github.com/lucasmatheus001">Lucas Matheus</a></td>
+</tr>
+<tr>
+</tr>
+<tr>
+<td>Desenvolvedor e Avaliador</td>
+<td><a href="https://github.com/iarhel">Iarhel Andrade</a></td>
+</tr>
+<tr>
+<td>Desenvolvedor e Avaliador</td>
+<td><a href="https://github.com/louzeiroalison">Alison Luiz</a></td>
+</tr>
+<tr>
+<td>Desenvolvedor e Avaliador</td>
+<td><a href="https://github.com/darkwhatchd">Daniel Evani</a></td>
+</tr>
+</tbody>
+</table>
+
+## Sprint Review
+
+### Planejado
+
+* Observar os cards novamente e realizar uma nova divisão se baseando nas prioridades a serem executadas;
+* Cadastro de Agendamentos;
+* Visualização de barbearias;
+* Cadastrar horários de atendimento
+* Sistemas de pagamentos
+* Criar funcionalidade de  ProfessionalProfile
+* Resolução problema Postgresql
+* Criar funcionalidades de  HaircutSchedule
+* Funcionalidade de avaliações de uma barbearia 
+
+### Implementado
+
+* Divisão concretas das issues conforme prioridades;
+* Cadastro de Agendamentos;
+* Visualização de barbearias;
+* Cadastrar horários de atendimento
+* Criar funcionalidade de  ProfessionalProfile
+* Resolução problema Postgresql
+* Criar funcionalidades de  HaircutSchedule
+* Funcionalidade de avaliações de uma barbearia
+
+## Sprint Retrospective
+
+### problemas
+
+* O grupo não conseguiu realizar o deploy.
+* O grupo não fez testes, contudo foram utilizadas técnicas e validações para o usuário , tanto para controle de acesso dos usuários, quanto para entrada de valores por parte do usuário.
+
+### Ações
+
+* O grupo deve organizar novamente e ver possíveis soluções para o protótipo a serem executados
+* Estudar mais sobre como fazer deploy
+
+***
 
 
 
