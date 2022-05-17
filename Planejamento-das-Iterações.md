@@ -6,6 +6,8 @@
 
 [3ª Iteração](https://github.com/ES2-UFPI/AppCut/wiki/Planejamento-das-Iterações#3ª-iteração)
 
+[Iteração Extra](https://github.com/ES2-UFPI/AppCut/wiki/Planejamento-das-Iterações#Iteração-Extra-(CHAT))
+
 ### Histórico de revisões deste documento
 
 ***
@@ -677,8 +679,10 @@ Lider: Lucas Matheus()
 
 # Iteração Extra (CHAT)
 - Responsável: Daniel Évani Lima dos Santos
+- Issue #34
+- Branch: chat
 
-#@ Planejamento
+## Planejamento
 
 - Nessa iteração, foi escolhido o desenvolvimento do Chat, para comunicação entre barbearia e clientes, podendo resolver possíveis cancelamentos, ou problemas, com a facilidade de fazer tudo no aplicativo.
 
