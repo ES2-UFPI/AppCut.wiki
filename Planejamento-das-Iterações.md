@@ -712,3 +712,4 @@ Lider: Lucas Matheus()
 - Problema para encontrar material, e por isso demorei para resolver alguns problemas, porém o resultado final foi satisfatório.
 
 ## Abaixo segue um vídeo mostrando como está o funcionamento do chat
+https://drive.google.com/file/d/1Klb4tLCAiTVVZ6BICafmsYUdiZFFCt_6/view?usp=sharing
