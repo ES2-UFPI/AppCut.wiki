@@ -677,6 +677,44 @@ Lider: Lucas Matheus()
 
 ***
 
+# Iteração Extra (Geolocalização e Método de pagamento)
+- Responsável: Iarhel Andrade Sabóia
+- Issues #36 e #40
+- Branch: Metodo_De_Pagamento e Geolocalizacao_API
+
+## Planejamento
+
+- Escolhido a aplicação e o desenvolvimento de uma API que pudesse situar melhor o cliente dentro do mapa onde a barbearia se localiza, podendo sanar possíveis dúvidas, ou problemas, que viessem a surgir em relação a localidade do estabelecimento
+
+## Ferramentas utilizadas para o desenvolvimento:
+
+- Maps JavaScript API
+
+# Explicação das ferramentas
+
+1. Maps JavaScript API: The Maps JavaScript API permite que você construa mapas interativos, dinâmicos e customizáveis para qualquer necessidade. No nosso caso foi usado o Google Maps, que é um serviço de pesquisa e visualização de mapas e imagens de satélite da Terra gratuito na web fornecido e desenvolvido pela empresa estadunidense Google.
+
+# Funcionamento da geolocalização:
+
+1. Com uma conta Google, faça seu login e solicite sua chave para utilizar a API no seu programa, sem ela o mapa não funciona (Ferramenta paga depois do periodo teste).
+
+2. Para que a geolocalização funcione a barbearia deve primeiro preencher seu endereço completo, incluindo a latitude e longitude de sua barbearia.
+
+3. Feito isso, a barbearia poderá ver no seu perfil profissional se corresponde a real localização do estabelecimento.
+
+4. Ao logar como cliente e clicar em uma das barbearias disponíveis, será exibido uma janela com o conteúdo da localização que foi passada para a API
+
+## Planejado
+- Realizei uma issue planejada, e uma não planejada. Visto que os métodos de pagamento foram bem triviais, resolvi implementar também algo que possa ser melhor avaliado.
+- Testes automatizados não foram feitos, por falta de tempo.
+
+## Problemas
+- Devido ao curto espaço de tempo, não pude realizar o processo TDD.
+- Conversão de Ruby para JavaScript foi bem desafiadora, já que a documentação é escassa e antiga.
+
+## Abaixo segue um vídeo mostrando como está o funcionamento da geolocalização
+https://youtu.be/Bd6CysVwDog
+
 # Iteração Extra (CHAT)
 - Responsável: Daniel Évani Lima dos Santos
 - Issue #34
