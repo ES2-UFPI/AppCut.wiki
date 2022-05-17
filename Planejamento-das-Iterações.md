@@ -675,7 +675,40 @@ Lider: Lucas Matheus()
 
 ***
 
+# Iteração Extra (CHAT)
+- Responsável: Daniel Évani Lima dos Santos
 
+#@ Planejamento
 
+- Nessa iteração, foi escolhido o desenvolvimento do Chat, para comunicação entre barbearia e clientes, podendo resolver possíveis cancelamentos, ou problemas, com a facilidade de fazer tudo no aplicativo.
 
+## Novas ferramentas utilizadas para o desenvolvimento:
 
+- Action Cable
+- Active Job
+
+# Explicação das ferramentas
+
+1. ActionCable: O Action Cable integra perfeitamente WebSockets com o resto da aplicação Rails. Permite que recursos em tempo real sejam escritos em Ruby no mesmo estilo e forma que o resto de sua aplicação Rails, ao mesmo tempo em que possui desempenho e escabilidade. Isso é uma oferta full-stack que fornece um framework Javascript do lado do cliente (client-side) e um framework Ruby do lado do servidor (server-side). Você tem acesso ao seu model de domínio completo escrito com o Active Record ou o ORM de sua escolha.
+
+2. ActiveJob: O Active Job é um framework para declarar jobs e fazê-los executar em uma variedade de backends de fila. Estes jobs podem ser qualquer coisa, de limpezas programadas regularmente, a cobranças de despesas, a envio de emails. Qualquer coisa que possa ser cortada em pequenas unidades de trabalho e executadas paralelamente.
+
+# Funcionamento do chat:
+
+1. O cliente deve estar logado na aplicação
+
+2. Deve entrar no perfil da barbearia, ou clicar no botão para ver os contatos.
+
+3. Ao clicar para conversar com uma barbearia, o cliente automaticamente tem o contato salvo, e já pode enviar mensagens, clicando no nome da barbearia, atraves dos contatos.
+
+4. Quando entra no chat, entra em ação os novos recursos (ActionCable e ActiveJob), onde o cliente fica conectado a um canal, com a barbearia (ActionCable), e ao enviar uma mensagem, é chamado o ActiveJob, para fazer com que a mensagem seja passada para a barbearia (e vice-versa) através do cable. A mensagem é renderizada automaticamente na tela dos usuários.
+
+## Planejado
+- Tudo que foi planejado, foi feito, para o funcionamento correto do chat.
+- Testes automatizados não foram feitos, por falta de tempo.
+
+## Problemas
+- Pouco tempo para deixar o layout mais bonito, e realizar os testes.
+- Problema para encontrar material, e por isso demorei para resolver alguns problemas, porém o resultado final foi satisfatório.
+
+## Abaixo segue um vídeo mostrando como está o funcionamento do chat
