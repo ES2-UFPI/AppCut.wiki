@@ -6,7 +6,7 @@
 
 [3ª Iteração](https://github.com/ES2-UFPI/AppCut/wiki/Planejamento-das-Iterações#3ª-iteração)
 
-[Iteração Extra](https://github.com/ES2-UFPI/AppCut/wiki/Planejamento-das-Iterações#Iteração-Extra-(CHAT))
+[Iteração Extra](https://github.com/ES2-UFPI/AppCut/wiki/Planejamento-das-Iterações#iteração-extra-chat)
 
 ### Histórico de revisões deste documento
 
